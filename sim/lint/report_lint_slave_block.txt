@@ -1,0 +1,275 @@
+
+  -----------------------------------------------------------------------------
+  Report Summary
+  -----------------------------------------------------------------------------
+  Product Info
+    Name    : VC Static Master Shell
+    Version : X-2025.06 -- May 29, 2025
+
+  Report Info
+    Created : Aug 31, 2026  14:54:29
+
+    TopLevelModule: apb_slave
+
+  -----------------------------------------------------------------------------
+  Management Summary
+  -----------------------------------------------------------------------------
+  Stage             Family      Fatals    Errors  Warnings     Infos
+  -----             --------  --------  --------  --------  --------
+  DESIGN_READ       DESIGN           0         0         1         0
+  LANGUAGE_CHECK    CODING           0         0         6         1
+  STRUCTURAL_CHECK  CODING           0         0         1        12
+  -----             --------  --------  --------  --------  --------
+  Total                              0         0         8        13
+
+
+  -----------------------------------------------------------------------------
+  Tree Summary
+  -----------------------------------------------------------------------------
+  Severity  Stage             Tag                  Count
+  --------  -----             -------------------  -----
+  warning   DESIGN_READ       DB_CANT_LOAD             1
+  warning   LANGUAGE_CHECK    STARC05-2.3.1.6          6
+  warning   STRUCTURAL_CHECK  STARC05-1.3.1.3          1
+  info      LANGUAGE_CHECK    ReportPortInfo-ML        1
+  info      STRUCTURAL_CHECK  RegInputOutput-ML       12
+  --------  -----             -------------------  -----
+  Total                                               21
+
+
+
+  -----------------------------------------------------------------------------
+  DB_CANT_LOAD  (1 warning/0 waived)
+  -----------------------------------------------------------------------------
+  Tag            : DB_CANT_LOAD
+  Violation      : DESIGN:1
+  MessageContent : Invalid link library file specified. Cannot load link library './/'
+
+
+  -----------------------------------------------------------------------------
+  STARC05-1.3.1.3  (1 warning/0 waived)
+  -----------------------------------------------------------------------------
+  Tag                 : STARC05-1.3.1.3
+  Description         : Asynchronous [SetOrReset] signal '[SeqSetRstNet]' ([FlopOrLatch]: '[DesignSeqNet]') used as non-[SetOrReset]/synchronous-[SetOrReset] at instance '[DesignInstanceName]' (File Name: '[RTL_FILENAME]' ,Line no.: '[RTL_LINE_NUM]')
+  Violation           : Lint:1
+  Goal                : lint_rtl
+  FileName            : ./../rtl/apb_slave.v
+  LineNumber          : 10
+  Statement           : input preset_n,
+  SetOrReset          : reset
+  FlopOrLatch         : flop
+  SeqSetRstNet        : preset_n
+  DesignSeqNet        : apb_ps[0]
+  DesignInstanceName  : spi_CR1/EN
+  RTL_FILENAME        : ./../rtl/apb_slave.v
+  RTL_LINE_NUM        : 182
+  Module              : apb_slave
+
+  -----------------------------------------------------------------------------
+  STARC05-2.3.1.6  (6 warnings/0 waived)
+  -----------------------------------------------------------------------------
+  Tag           : STARC05-2.3.1.6
+  Description   : Checking for logic level of reset '[Signal]' different from the edge specified in sensitivity list
+  Violation     : Lint:14
+  Goal          : lint_rtl
+  Module        : apb_slave
+  FileName      : ./../rtl/apb_slave.v
+  LineNumber    : 69
+  Statement     : if(~preset_n)
+  Signal        : preset_n
+  -----------------------------------------------------------------------------
+  Tag           : STARC05-2.3.1.6
+  Description   : Checking for logic level of reset '[Signal]' different from the edge specified in sensitivity list
+  Violation     : Lint:15
+  Goal          : lint_rtl
+  Module        : apb_slave
+  FileName      : ./../rtl/apb_slave.v
+  LineNumber    : 115
+  Statement     : if(~preset_n)
+  Signal        : preset_n
+  -----------------------------------------------------------------------------
+  Tag           : STARC05-2.3.1.6
+  Description   : Checking for logic level of reset '[Signal]' different from the edge specified in sensitivity list
+  Violation     : Lint:16
+  Goal          : lint_rtl
+  Module        : apb_slave
+  FileName      : ./../rtl/apb_slave.v
+  LineNumber    : 180
+  Statement     : if(~preset_n)
+  Signal        : preset_n
+  -----------------------------------------------------------------------------
+  Tag           : STARC05-2.3.1.6
+  Description   : Checking for logic level of reset '[Signal]' different from the edge specified in sensitivity list
+  Violation     : Lint:17
+  Goal          : lint_rtl
+  Module        : apb_slave
+  FileName      : ./../rtl/apb_slave.v
+  LineNumber    : 276
+  Statement     : if(~preset_n)
+  Signal        : preset_n
+  -----------------------------------------------------------------------------
+  Tag           : STARC05-2.3.1.6
+  Description   : Checking for logic level of reset '[Signal]' different from the edge specified in sensitivity list
+  Violation     : Lint:18
+  Goal          : lint_rtl
+  Module        : apb_slave
+  FileName      : ./../rtl/apb_slave.v
+  LineNumber    : 307
+  Statement     :   if(!preset_n)
+  Signal        : preset_n
+  -----------------------------------------------------------------------------
+  Tag           : STARC05-2.3.1.6
+  Description   : Checking for logic level of reset '[Signal]' different from the edge specified in sensitivity list
+  Violation     : Lint:19
+  Goal          : lint_rtl
+  Module        : apb_slave
+  FileName      : ./../rtl/apb_slave.v
+  LineNumber    : 326
+  Statement     :   if(!preset_n)
+  Signal        : preset_n
+
+  -----------------------------------------------------------------------------
+  RegInputOutput-ML  (12 infos/0 waived)
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:2
+  Goal                : lint_rtl
+  FileName            : ./../rtl/apb_slave.v
+  LineNumber          : 92
+  Statement           : ENABLE:if(!psel && !penable)
+  Signal              : psel
+  Module              : apb_slave
+  DesignObjHierarchy  : apb_slave
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:3
+  Goal                : lint_rtl
+  FileName            : ./../rtl/apb_slave.v
+  LineNumber          : 92
+  Statement           : ENABLE:if(!psel && !penable)
+  Signal              : penable
+  Module              : apb_slave
+  DesignObjHierarchy  : apb_slave
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:4
+  Goal                : lint_rtl
+  FileName            : ./../rtl/apb_slave.v
+  LineNumber          : 16
+  Statement           : input ss,
+  Signal              : ss
+  Module              : apb_slave
+  DesignObjHierarchy  : apb_slave
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:5
+  Goal                : lint_rtl
+  FileName            : ./../rtl/apb_slave.v
+  LineNumber          : 345
+  Statement           : 			if(((spi_mode==spi_run)||(spi_mode==spi_wait))&& (receive_data))
+  Signal              : receive_data
+  Module              : apb_slave
+  DesignObjHierarchy  : apb_slave
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:6
+  Goal                : lint_rtl
+  FileName            : ./../rtl/apb_slave.v
+  LineNumber          : 19
+  Statement           : input tip,
+  Signal              : tip
+  Module              : apb_slave
+  DesignObjHierarchy  : apb_slave
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:7
+  Goal                : lint_rtl
+  FileName            : ./../rtl/apb_slave.v
+  LineNumber          : 28
+  Statement           : output spi_int,
+  Signal              : spi_int
+  Module              : apb_slave
+  DesignObjHierarchy  : apb_slave
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:8
+  Goal                : lint_rtl
+  FileName            : ./../rtl/apb_slave.v
+  LineNumber          : 29
+  Statement           : output pready,
+  Signal              : pready
+  Module              : apb_slave
+  DesignObjHierarchy  : apb_slave
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:9
+  Goal                : lint_rtl
+  FileName            : ./../rtl/apb_slave.v
+  LineNumber          : 30
+  Statement           : output pslvrr,
+  Signal              : pslvrr
+  Module              : apb_slave
+  DesignObjHierarchy  : apb_slave
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:10
+  Goal                : lint_rtl
+  FileName            : ./../rtl/apb_slave.v
+  LineNumber          : 20
+  Statement           : output reg [data_wi-1:0]prdata,
+  Signal              : prdata[7:0]
+  Module              : apb_slave
+  DesignObjHierarchy  : apb_slave
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:11
+  Goal                : lint_rtl
+  FileName            : ./../rtl/apb_slave.v
+  LineNumber          : 340
+  Statement           : 	if(spi_DR==pwdata && spi_DR!=miso_data && ((spi_mode==spi_run) || (spi_mode==spi_wait)))
+  Signal              : miso_data[7:0]
+  Module              : apb_slave
+  DesignObjHierarchy  : apb_slave
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:12
+  Goal                : lint_rtl
+  FileName            : ./../rtl/apb_slave.v
+  LineNumber          : 332
+  Statement           : 	if(paddr==3'b101)
+  Signal              : paddr[2:0]
+  Module              : apb_slave
+  DesignObjHierarchy  : apb_slave
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:13
+  Goal                : lint_rtl
+  FileName            : ./../rtl/apb_slave.v
+  LineNumber          : 333
+  Statement           : 		spi_DR<=pwdata;
+  Signal              : pwdata[7:0]
+  Module              : apb_slave
+  DesignObjHierarchy  : apb_slave
+
+  -----------------------------------------------------------------------------
+  ReportPortInfo-ML  (1 info/0 waived)
+  -----------------------------------------------------------------------------
+  Tag           : ReportPortInfo-ML
+  Description   : Port Information for top design unit has been generated. For details see report ReportPortInfo.rpt
+  Violation     : Lint:20
+  Goal          : lint_rtl
+  FileName      : /home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/sim/vcst_rtdb/.internal/spyglass/vc_lint0/apb_slave/VC_GOAL0/spyglass_reports/morelint/ReportPortInfo
+  LineNumber    : 1
+  Statement     : #     Comment          : Report Top Level Module Port Info

@@ -1,0 +1,15 @@
+/home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/rtl/br_gen.v {1 {vlog -work work -vopt -stats=none /home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/rtl/br_gen.v
+QuestaSim-64 vlog 2024.1_2 Compiler 2024.03 Mar 28 2024
+-- Compiling module br_gen
+
+Top level modules:
+	br_gen
+
+} {} {}} /home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/tb/br_gen_tb.v {1 {vlog -work work -vopt -stats=none /home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/tb/br_gen_tb.v
+QuestaSim-64 vlog 2024.1_2 Compiler 2024.03 Mar 28 2024
+-- Compiling module br_gen_tb
+
+Top level modules:
+	br_gen_tb
+
+} {} {}}

@@ -1,0 +1,48 @@
+# //  Questa Sim-64
+# //  Version 2024.1_2 linux_x86_64 Mar 28 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+project open /home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/sim/spi_top.mpf
+# Loading project spi_top
+# Compile of spi_top.v was successful.
+# Compile of spi_top_tb.v was successful.
+# Compile of apb_slave.v was successful.
+# Compile of br_gen.v was successful.
+# Compile of sc_select.v was successful.
+# Compile of shift_reg.v was successful.
+# Compile of apb_slave_tb.v was successful.
+# 7 compiles, 0 failed with no errors.
+vsim work.spi_top_tb -voptargs=+acc
+# vsim work.spi_top_tb -voptargs="+acc" 
+# Start time: 12:22:59 on Dec 16,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading work.spi_top_tb(fast)
+# Loading work.spi_top(fast)
+# Loading work.apb_slave(fast)
+# Loading work.br_gen(fast)
+# Loading work.sc_select(fast)
+# Loading work.shift_reg(fast)
+add wave -position insertpoint sim:/spi_top_tb/n1/n1/*
+add wave -position insertpoint sim:/spi_top_tb/n1/n0/*
+add wave -position insertpoint sim:/spi_top_tb/n1/n0/*
+add wave -position insertpoint sim:/spi_top_tb/n1/n0/*
+add wave -position insertpoint sim:/spi_top_tb/n1/n1/*
+add wave -position insertpoint sim:/spi_top_tb/n1/n2/*
+add wave -position insertpoint sim:/spi_top_tb/n1/n3/*
+run -all
+# ** Note: $finish    : /home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/tb/spi_top_tb.v(102)
+#    Time: 820 ns  Iteration: 0  Instance: /spi_top_tb
+# 1
+# Break in Module spi_top_tb at /home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/tb/spi_top_tb.v line 102
+# End time: 12:48:55 on Dec 16,2026, Elapsed time: 0:25:56
+# Errors: 0, Warnings: 2

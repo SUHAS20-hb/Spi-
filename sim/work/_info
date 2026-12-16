@@ -1,0 +1,598 @@
+m255
+K4
+z2
+Z0 !s12c _opt
+Z1 !s99 nomlopt
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+Z2 !s12c _opt2
+R1
+Z3 !s12c _opt1
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R3
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R2
+R1
+R0
+R1
+R0
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R3
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+!s11f vlog 2024.1_2 2024.03, Mar 28 2024
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z4 d/home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/sim
+T_opt
+!s110 1788245395
+Vh0Cmc`WfJY9ARmJ;;`GQ@0
+04 10 4 work spi_top_tb fast 0
+=5-000ae431a4f1-6a967593-5f378-17b744
+R1
+Z5 !s12f OEM100
+Z6 !s12b OEM100
+Z7 !s124 OEM100
+Z8 o-quiet -auto_acc_if_foreign -work work +acc
+Z9 tCvgOpt 0
+n@_opt
+Z10 OL;O;2024.1_2;79
+R4
+T_opt1
+!s110 1788178550
+VzhKbM;jHU>LR0PI417AH?3
+04 12 4 work apb_slave_tb fast 0
+=1-000ae431a4f1-6a957076-a5125-3fba54
+R1
+R5
+R6
+R7
+R8
+R9
+n@_opt1
+R10
+R4
+T_opt2
+!s110 1788178625
+VC@7D;zz_mY5Wm4jH21FLS3
+04 12 4 work shift_reg_tb fast 0
+=1-000ae431a4f1-6a9570c1-757b-3fbd27
+R1
+R5
+R6
+R7
+R8
+R9
+n@_opt2
+R10
+R4
+vapb_slave
+2/home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/rtl/apb_slave.v
+Z11 !s110 1797403967
+!i10b 1
+!s100 @HW>moCd[mATM0FAK_k^?1
+I<>TPN?<DIgGoaIJBUzEkE1
+R4
+w1788179291
+8/home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/rtl/apb_slave.v
+F/home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/rtl/apb_slave.v
+!i122 589
+L0 2 355
+Z12 VDg1SIo80bB@j0V0VzS_@n1
+Z13 OL;L;2024.1_2;79
+r1
+!s85 0
+31
+Z14 !s108 1797403967.000000
+!s107 /home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/rtl/apb_slave.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|/home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/rtl/apb_slave.v|
+!i113 0
+Z15 o-work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R9
+vapb_slave_tb
+2/home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/tb/apb_slave_tb.v
+R11
+!i10b 1
+!s100 b;33=g7z959oS318^RN?d3
+IXbH8Mgo6HFOmF4WP8n^TQ3
+R4
+w1788167949
+8/home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/tb/apb_slave_tb.v
+F/home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/tb/apb_slave_tb.v
+!i122 593
+L0 2 216
+R12
+R13
+r1
+!s85 0
+31
+R14
+!s107 /home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/tb/apb_slave_tb.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|/home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/tb/apb_slave_tb.v|
+!i113 0
+R15
+R9
+vapb_spi_tb
+Z16 2/home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/tb/spi_top_tb.v
+!s110 1788172501
+!i10b 1
+!s100 VdT>A_oQH:2FR28DDaU3z3
+Iz1`c:Y0gzPMVXkk7m>67b0
+R4
+w1788172498
+Z17 8/home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/tb/spi_top_tb.v
+Z18 F/home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/tb/spi_top_tb.v
+!i122 355
+L0 1 107
+R12
+R13
+r1
+!s85 0
+31
+!s108 1788172501.000000
+Z19 !s107 /home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/tb/spi_top_tb.v|
+Z20 !s90 -reportprogress|300|-work|work|-vopt|-stats=none|/home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/tb/spi_top_tb.v|
+!i113 0
+R15
+R9
+vbr_gen
+2/home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/rtl/br_gen.v
+R11
+!i10b 1
+!s100 a?U9Ug@27f=?nK=T:^27N1
+ImLiacC0UcS<aHS125Z>EK3
+R4
+w1788177070
+8/home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/rtl/br_gen.v
+F/home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/rtl/br_gen.v
+!i122 590
+L0 1 162
+R12
+R13
+r1
+!s85 0
+31
+R14
+!s107 /home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/rtl/br_gen.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|/home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/rtl/br_gen.v|
+!i113 0
+R15
+R9
+vbr_gen_tb
+2/home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/tb/br_gen_tb.v
+!s110 1788177072
+!i10b 1
+!s100 2K<>P16FEKhhPbSLL=b7W2
+InX>::F]mbPB2CfRZn4BOJ2
+R4
+w1787635493
+8/home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/tb/br_gen_tb.v
+F/home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/tb/br_gen_tb.v
+!i122 449
+L0 1 80
+R12
+R13
+r1
+!s85 0
+31
+!s108 1788177072.000000
+!s107 /home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/tb/br_gen_tb.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|/home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/tb/br_gen_tb.v|
+!i113 0
+R15
+R9
+vsc_select
+2/home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/rtl/sc_select.v
+R11
+!i10b 1
+!s100 lS3;d59Yd2jz171mEkVg@3
+I31Zl=EUPWX?T?mN4dNLab3
+R4
+w1788245389
+8/home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/rtl/sc_select.v
+F/home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/rtl/sc_select.v
+!i122 591
+Z21 L0 1 105
+R12
+R13
+r1
+!s85 0
+31
+R14
+!s107 /home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/rtl/sc_select.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|/home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/rtl/sc_select.v|
+!i113 0
+R15
+R9
+vsc_select_tb
+2/home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/tb/sc_select_tb.v
+!s110 1787548176
+!i10b 1
+!s100 h1:mNL[EFA0OlNR_e7bB[1
+I1HC>@aOOW7X9DnElFE0h:3
+R4
+w1787547714
+8/home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/tb/sc_select_tb.v
+F/home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/tb/sc_select_tb.v
+!i122 121
+L0 1 53
+R12
+R13
+r1
+!s85 0
+31
+!s108 1787548176.000000
+!s107 /home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/tb/sc_select_tb.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|/home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/tb/sc_select_tb.v|
+!i113 0
+R15
+R9
+vshift_reg
+2/home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/rtl/shift_reg.v
+R11
+!i10b 1
+!s100 fKX7Un@X51Zi@g6ioN:C52
+IM^e_^__mWWz2XK@=`QDAN0
+R4
+w1787798682
+8/home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/rtl/shift_reg.v
+F/home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/rtl/shift_reg.v
+!i122 592
+L0 1 222
+R12
+R13
+r1
+!s85 0
+31
+R14
+!s107 /home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/rtl/shift_reg.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|/home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/rtl/shift_reg.v|
+!i113 0
+R15
+R9
+vshift_reg_tb
+2/home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/tb/shift_reg_tb.v
+!s110 1788178609
+!i10b 1
+!s100 E6o2Y3T@h@_e6bP^hW3h01
+ITMgk8G?]Lm2cKmWTzTI9:3
+R4
+w1787802934
+8/home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/tb/shift_reg_tb.v
+F/home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/tb/shift_reg_tb.v
+!i122 495
+L0 2 127
+R12
+R13
+r1
+!s85 0
+31
+!s108 1788178608.000000
+!s107 /home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/tb/shift_reg_tb.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|/home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/tb/shift_reg_tb.v|
+!i113 0
+R15
+R9
+vspi_top
+2/home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/rtl/spi_top.v
+R11
+!i10b 1
+!s100 0bXhHVg17Y<B>6b7Ta<?63
+I8=7Hk^<<YHdC:8043jd5T1
+R4
+w1788175858
+8/home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/rtl/spi_top.v
+F/home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/rtl/spi_top.v
+!i122 587
+L0 1 44
+R12
+R13
+r1
+!s85 0
+31
+R14
+!s107 /home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/rtl/spi_top.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|/home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/rtl/spi_top.v|
+!i113 0
+R15
+R9
+vspi_top_tb
+R16
+R11
+!i10b 1
+!s100 `Y>zbZ6TD@i3g8LSTCX_:1
+I8N_[AzHF6I7cfdU:jGAdM2
+R4
+w1788179751
+R17
+R18
+!i122 588
+R21
+R12
+R13
+r1
+!s85 0
+31
+R14
+R19
+R20
+!i113 0
+R15
+R9

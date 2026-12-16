@@ -1,0 +1,50 @@
+/home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/rtl/apb_slave.v {1 {vlog -work work -vopt -stats=none /home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/rtl/apb_slave.v
+QuestaSim-64 vlog 2024.1_2 Compiler 2024.03 Mar 28 2024
+-- Compiling module apb_slave
+
+Top level modules:
+	apb_slave
+
+} {} {}} /home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/rtl/sc_select.v {1 {vlog -work work -vopt -stats=none /home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/rtl/sc_select.v
+QuestaSim-64 vlog 2024.1_2 Compiler 2024.03 Mar 28 2024
+-- Compiling module sc_select
+
+Top level modules:
+	sc_select
+
+} {} {}} /home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/rtl/br_gen.v {1 {vlog -work work -vopt -stats=none /home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/rtl/br_gen.v
+QuestaSim-64 vlog 2024.1_2 Compiler 2024.03 Mar 28 2024
+-- Compiling module br_gen
+
+Top level modules:
+	br_gen
+
+} {} {}} /home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/tb/apb_slave_tb.v {1 {vlog -work work -vopt -stats=none /home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/tb/apb_slave_tb.v
+QuestaSim-64 vlog 2024.1_2 Compiler 2024.03 Mar 28 2024
+-- Compiling module apb_slave_tb
+
+Top level modules:
+	apb_slave_tb
+
+} {} {}} /home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/rtl/spi_top.v {1 {vlog -work work -vopt -stats=none /home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/rtl/spi_top.v
+QuestaSim-64 vlog 2024.1_2 Compiler 2024.03 Mar 28 2024
+-- Compiling module spi_top
+
+Top level modules:
+	spi_top
+
+} {} {}} /home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/tb/spi_top_tb.v {1 {vlog -work work -vopt -stats=none /home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/tb/spi_top_tb.v
+QuestaSim-64 vlog 2024.1_2 Compiler 2024.03 Mar 28 2024
+-- Compiling module spi_top_tb
+
+Top level modules:
+	spi_top_tb
+
+} {} {}} /home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/rtl/shift_reg.v {1 {vlog -work work -vopt -stats=none /home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/rtl/shift_reg.v
+QuestaSim-64 vlog 2024.1_2 Compiler 2024.03 Mar 28 2024
+-- Compiling module shift_reg
+
+Top level modules:
+	shift_reg
+
+} {} {}}

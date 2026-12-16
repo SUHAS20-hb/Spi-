@@ -1,0 +1,15 @@
+/home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/rtl/apb_slave.v {1 {vlog -work work -vopt -stats=none /home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/rtl/apb_slave.v
+QuestaSim-64 vlog 2024.1_2 Compiler 2024.03 Mar 28 2024
+-- Compiling module apb_slave
+
+Top level modules:
+	apb_slave
+
+} {} {}} /home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/tb/apb_slave_tb.v {1 {vlog -work work -vopt -stats=none /home2/B132B/SuhasH/VLSI_RN_OFFLINE/Project_APB_SPI/tb/apb_slave_tb.v
+QuestaSim-64 vlog 2024.1_2 Compiler 2024.03 Mar 28 2024
+-- Compiling module apb_slave_tb
+
+Top level modules:
+	apb_slave_tb
+
+} {} {}}
